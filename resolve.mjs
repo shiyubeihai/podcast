@@ -168,6 +168,48 @@ export async function readSelf() {
   return out;
 }
 
+/**
+ * 自测卡（self.json 的 quizzes）：不是音频，点开是一组问答。
+ */
+export async function readQuizzes() {
+  const f = Bun.file(SELF);
+  if (!(await f.exists())) return [];
+
+  let cfg;
+  try {
+    cfg = await f.json();
+  } catch (e) {
+    return [];
+  }
+
+  const out = [];
+  for (const q of cfg.quizzes || []) {
+    if (!q || !q.title || !Array.isArray(q.cards) || !q.cards.length) continue;
+    const cards = q.cards.filter((c) => c && c.q && c.a);
+    out.push({
+      id: 'quiz:' + (q.slug || q.title),
+      title: q.title,
+      album: q.album || '未分组',
+      duration: 0,
+      audio: '',
+      cover: '',
+      expires: 0,
+      ok: true,
+      self: true,
+      kind: 'quiz',
+      quiz: {
+        prompt: q.prompt || '题目',
+        answer: q.answer || '答案',
+        cards
+      },
+      text: '',
+      link: ''
+    });
+    log(`  ◆ ${q.title} · ${cards.length} 张卡`);
+  }
+  return out;
+}
+
 /* ---------- 调豆包接口 ---------- */
 
 export async function fetchEpisode(token) {
@@ -240,6 +282,7 @@ async function main() {
   const linksText = await Bun.file(LINKS).text().catch(() => '');
   const links = readLinks(linksText);
   const selfItems = await readSelf();
+  const quizItems = await readQuizzes();
 
   if (!links.length && !selfItems.length) {
     log('links.txt 和 self.json 里都没有内容，写出空清单');
@@ -328,8 +371,14 @@ async function main() {
     }
   }
 
-  // 自己生成的接在末尾。页面按专辑归并，所以它们会落在对应专辑的最后。
-  items.push(...selfItems);
+  // 自己生成的接在末尾。页面按专辑归并，所以它们会落在对应专辑的最后；
+  // 按标题里的编号排，避免 09 自测排在 10 前面。
+  const numOf = (t) => {
+    const m = String(t).match(/^[★☆!！\s]*(\d{1,3})/);
+    return m ? Number(m[1]) : 999;
+  };
+  const extra = [...selfItems, ...quizItems].sort((a, b) => numOf(a.title) - numOf(b.title));
+  items.push(...extra);
 
   const out = {
     schema: 1,
