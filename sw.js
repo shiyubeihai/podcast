@@ -3,7 +3,7 @@
  * library.json 和音频始终走网络，避免读到过期的签名地址。
  * 改 index.html 后必须把 VERSION +1，否则手机上还是旧版。
  */
-const VERSION = '2.8.0';
+const VERSION = '2.8.2';
 const CACHE = 'podcast-' + VERSION;
 
 const ASSETS = [
@@ -53,7 +53,7 @@ self.addEventListener('fetch', (e) => {
   // 页面导航：先走网络，拿不到再用缓存
   if (req.mode === 'navigate') {
     e.respondWith(
-      fetch(req)
+      fetch(req, { cache: 'no-store' })
         .then((res) => {
           const copy = res.clone();
           caches.open(CACHE).then((c) => c.put('./index.html', copy)).catch(() => {});
