@@ -64,6 +64,38 @@
       "file": "self/婴儿期气质与依恋.mp3",
       "script": "self/婴儿期气质与依恋-文稿.txt",
       "duration": 468
+    },
+    {
+      "slug": "幼儿到青少年",
+      "album": "发展心理学",
+      "title": "★★★ 07 幼儿到青少年：游戏、采择与同一性",
+      "file": "self/幼儿到青少年.mp3",
+      "script": "self/幼儿到青少年-文稿.txt",
+      "duration": 429
+    },
+    {
+      "slug": "布鲁纳认知发现说",
+      "album": "教育心理学",
+      "title": "★★★ 15 布鲁纳：认知发现说与两张对比表",
+      "file": "self/布鲁纳认知发现说.mp3",
+      "script": "self/布鲁纳认知发现说-文稿.txt",
+      "duration": 393
+    },
+    {
+      "slug": "道德与心理理论",
+      "album": "发展心理学",
+      "title": "★★★ 08 道德、语言与心理理论",
+      "file": "self/道德与心理理论.mp3",
+      "script": "self/道德与心理理论-文稿.txt",
+      "duration": 414
+    },
+    {
+      "slug": "成年与老年",
+      "album": "发展心理学",
+      "title": "★★★ 09 成年与老年：三期任务、老化四理论与临终五阶段",
+      "file": "self/成年与老年.mp3",
+      "script": "self/成年与老年-文稿.txt",
+      "duration": 292
     }
   ],
   "quizzes": [
