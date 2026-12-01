@@ -96,6 +96,14 @@
       "file": "self/成年与老年.mp3",
       "script": "self/成年与老年-文稿.txt",
       "duration": 292
+    },
+    {
+      "slug": "学习与观察学习",
+      "album": "普通心理学",
+      "title": "★★★ 22 学习：强化四象限与观察学习四过程",
+      "file": "self/学习-强化与观察学习.mp3",
+      "script": "self/学习-强化与观察学习-文稿.txt",
+      "duration": 431
     }
   ],
   "quizzes": [
