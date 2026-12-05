@@ -171,51 +171,67 @@
     },
     {
       "slug": "方差分析",
-      "album": "心理统计与测量",
-      "title": "★★★ 14 方差分析：F、η² 与完整算例",
+      "album": "心理统计",
+      "title": "★★★ 08 方差分析：F、η² 与完整算例",
       "file": "self/统计-方差分析.mp3",
       "script": "self/统计-方差分析-文稿.txt",
       "duration": 734
     },
     {
       "slug": "效应量与检验力",
-      "album": "心理统计与测量",
-      "title": "★★★ 15 效应量与检验力：d、η²、power 与真实例题",
+      "album": "心理统计",
+      "title": "★★★ 09 效应量与检验力：d、η²、power 与真实例题",
       "file": "self/统计-效应量与检验力.mp3",
       "script": "self/统计-效应量与检验力-文稿.txt",
       "duration": 419
     },
     {
       "slug": "卡方检验",
-      "album": "心理统计与测量",
-      "title": "★★★ 16 卡方检验：拟合优度、独立性与 Yates 校正",
+      "album": "心理统计",
+      "title": "★★★ 10 卡方检验：拟合优度、独立性与 Yates 校正",
       "file": "self/统计-卡方检验.mp3",
       "script": "self/统计-卡方检验-文稿.txt",
       "duration": 405
     },
     {
       "slug": "非参数检验",
-      "album": "心理统计与测量",
-      "title": "★★★ 17 非参数检验：秩检验、U、H、Spearman 与敏感性分析",
+      "album": "心理统计",
+      "title": "★★★ 11 非参数检验：秩检验、U、H、Spearman 与敏感性分析",
       "file": "self/统计-非参数检验.mp3",
       "script": "self/统计-非参数检验-文稿.txt",
       "duration": 464
     },
     {
       "slug": "选检验决策树",
-      "album": "心理统计与测量",
-      "title": "★★★ 18 选检验决策树：数人头、比均值、比方差",
+      "album": "心理统计",
+      "title": "★★★ 12 选检验决策树：数人头、比均值、比方差",
       "file": "self/统计-选检验决策树.mp3",
       "script": "self/统计-选检验决策树-文稿.txt",
       "duration": 361
     },
     {
       "slug": "描述统计",
-      "album": "心理统计与测量",
-      "title": "★★★ 13 描述统计：四种量表、集中离散与标准分数",
+      "album": "心理统计",
+      "title": "★★★ 07 描述统计：四种量表、集中离散与标准分数",
       "file": "self/统计-描述统计.mp3",
       "script": "self/统计-描述统计-文稿.txt",
       "duration": 523
+    },
+    {
+      "slug": "测验编制与常见测验",
+      "album": "心理测量",
+      "title": "★★★ 07 测验编制与常见心理测验：八步、项目分析与常用量表",
+      "file": "self/统计-测验编制与常见测验.mp3",
+      "script": "self/统计-测验编制与常见测验-文稿.txt",
+      "duration": 538
+    },
+    {
+      "slug": "知识的表征",
+      "album": "教育心理学",
+      "title": "★★★ 16 知识的表征：命题网络、图式与 ACT",
+      "file": "self/教育-知识的表征.mp3",
+      "script": "self/教育-知识的表征-文稿.txt",
+      "duration": 559
     }
   ],
   "quizzes": [
