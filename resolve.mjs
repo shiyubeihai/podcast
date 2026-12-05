@@ -380,12 +380,27 @@ async function main() {
   const extra = [...selfItems, ...quizItems].sort((a, b) => numOf(a.title) - numOf(b.title));
   items.push(...extra);
 
+  // 同一专辑内按标题编号排序：外链与自建集混排，保证总结落在最后
+  const albumOrder = [];
+  const byAlbum = new Map();
+  for (const it of items) {
+    const a = it.album || '未分组';
+    if (!byAlbum.has(a)) { byAlbum.set(a, []); albumOrder.push(a); }
+    byAlbum.get(a).push(it);
+  }
+  const orderedItems = [];
+  for (const a of albumOrder) {
+    const list = byAlbum.get(a);
+    list.sort((x, y) => numOf(x.title) - numOf(y.title));
+    orderedItems.push(...list);
+  }
+
   const out = {
     schema: 1,
     updatedAt: new Date().toISOString(),
-    count: items.length,
+    count: orderedItems.length,
     failed,
-    items
+    items: orderedItems
   };
 
   await Bun.write(OUT, JSON.stringify(out, null, 2) + '\n');
