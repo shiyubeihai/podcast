@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-04T16:17:03.260Z",
-  "count": 82,
+  "updatedAt": "2026-12-05T00:54:29.409Z",
+  "count": 83,
   "failed": 0,
   "items": [
     {
@@ -950,6 +950,19 @@
       "link": "https://www.doubao.com/podcast/00a4d78cf5b6"
     },
     {
+      "id": "self:描述统计",
+      "title": "★★★ 13 描述统计：四种量表、集中离散与标准分数",
+      "album": "心理统计与测量",
+      "duration": 523,
+      "audio": "self/统计-描述统计.mp3",
+      "cover": "",
+      "expires": 0,
+      "ok": true,
+      "self": true,
+      "text": "# 心理统计 13 描述统计\n# 覆盖集中趋势、离散趋势、标准分数、统计图表与算例\n\nA: 这一集讲描述统计，任务是把一堆原始数据压缩成几个能说明问题的数。\nB: 描述统计有两大家族：集中趋势告诉你数据围绕哪里，离散趋势告诉你数据散得多开；再加上标准分数，就能比较不同测验。\nA: 在讲平均数之前，先分四种量表，因为量表水平决定你能算什么。\nB: 命名、顺序、等距、比例，能力依次增强。\nA: 命名量表。\nB: 只能分类，不能排序；比如性别、血型；只能算频数、百分比、卡方、众数。\nA: 顺序量表。\nB: 能排序，但间距不等，也没有绝对零点；比如名次、职称、满意度等级；用中数、百分等级、斯皮尔曼等级相关、秩检验。\nA: 等距量表。\nB: 有相等单位，但没有绝对零点；比如摄氏温度、智力分数、标准分数；能加减，不能乘除；用平均数、标准差、皮尔逊相关、t 和 F。\nA: 比例量表。\nB: 有相等单位，也有绝对零点；比如身高、体重、反应时、收入；四则运算都能做。\nA: 口诀。\nB: 命名判等，顺序比大小，等距能加减，比例能乘除。\nA: 为什么先讲这个？\nB: 后面选平均数、中数、众数，选参数还是非参数，都取决于量表水平。\nA: 这几种量表怎么编制？\nB: 顺序量表用等级排列或对偶比较；等距用二分法、差别阈限、瑟斯顿或李克特；比例用数量估计或数量生产。\nA: 等级排列。\nB: 让被试把 n 个刺激按某个维度排序，多名被试取平均等级；平均等级越低，排得越靠前。\nA: 对偶比较。\nB: 所有刺激两两配对，每次选一个；配对数 n 乘 n 减一除以二，重复 m 次就再乘 m；统计每个刺激被选中的比例。\nA: 二分法。\nB: 给两个刺激，让被试找一个主观上正好在中间的刺激，再对两半继续二分，得到等距刻度。\nA: 差别阈限法。\nB: 以最小可觉差为单位，逐级增加刺激，把每个最小可觉差当作一个等距单位；前提是最小可觉差等距。\nA: 瑟斯顿和李克特。\nB: 瑟斯顿让评定者把陈述分到十一个等级，取中位数作量表值、四分差作模糊度；李克特用五点或七点求和，严格说是顺序量表，实际常当等距用。\nA: 比例量表。\nB: 数量估计法是给标准刺激一个数值，让被试按比例给其他刺激赋值；数量生产法反过来，给数值让被试调整刺激。\nA: 两套体系怎么分？\nB: 心理物理用费希纳和史蒂文斯，对象是刺激和感觉；心理测量用瑟斯顿和李克特，对象是态度和人格。\nA: 先讲集中趋势。\nB: 三个常用指标：算术平均数、中数、众数。\nA: 平均数怎么算？\nB: 所有分数相加除以人数；如果是分组数据，用组中值乘次数，再做加权平均。\nA: 加权平均的公式。\nB: 加权平均数等于各组的数值乘权数之和，除以权数之和。\nA: 平均数的优缺点。\nB: 优点是用到每个数据、适合进一步计算；缺点是受极端值影响大。\nA: 中数。\nB: 把数据排序后位于中间的那个数；人数是奇数取中间一个，偶数取中间两个的平均。\nA: 中数的优缺点。\nB: 优点是抗极端值，适合偏态分布和开口数据；缺点是稳定性不如平均数，进一步计算不方便。\nA: 众数。\nB: 出现次数最多的数；类别数据只能用众数。\nA: 三者怎么选？\nB: 正态、要继续算，用平均数；偏态、有极端值，用中数；分类或粗略描述，用众数。\nA: 偏态时三者什么关系？\nB: 正偏时平均数大于中数大于众数；负偏时平均数小于中数小于众数。\nA: 再讲离散趋势。\nB: 常用全距、四分差、平均差、方差、标准差，还有变异系数。\nA: 全距。\nB: 最大值减最小值；最快，但只看两个端点，受极端值影响最大。\nA: 四分差。\nB: 先算第一和第三四分位数，四分差等于 Q3 减 Q1 再除以二；它描述中间一半数据的散布，抗极端值。\nA: 平均差。\nB: 每个分数减平均数取绝对值，加起来除以人数；直观，但绝对值不好做进一步运算。\nA: 方差。\nB: 每个分数减平均数平方，再求和除以人数；总体方差除以 N，样本方差除以 n 减一。\nA: 为什么样本要除以 n 减一？\nB: 因为样本平均数代替总体平均数会损失一个自由度；除以 n 减一是无偏估计。\nA: 标准差。\nB: 方差开方；单位和原始数据一致，所以比方差更好解释。\nA: 变异系数。\nB: 标准差除以平均数再乘百分之百；没有单位，可以比较不同量纲或不同均值的离散程度。\nA: 离散趋势有什么用？\nB: 描述数据的分散程度，判断平均数代表性，还是标准分数、信度、效应量的基础。\nA: 举一组数算一遍。\nB: 二、四、四、六、九，五个人。\nA: 集中趋势。\nB: 平均数是二十五除以五等于五；排序后中间是四，中数是四；四出现两次，众数也是四。\nA: 离散趋势。\nB: 离均差是负三、负一、负一、正一、正四；平方和是九加一加一加一加十六，等于二十八。\nA: 方差。\nB: 总体方差是二十八除以五等于五点六；样本方差是二十八除以四等于七。\nA: 标准差。\nB: 总体标准差约二点三七，样本标准差约二点六五。\nA: 标准分数。\nB: Z 等于原始分数减平均数，再除以标准差；比如九分，用样本标准差算，Z 等于九减五除以二点六五，约一点五一。\nA: Z 分数的性质。\nB: 平均数是零，标准差是一；没有单位，可以跨测验比较，也可以相加合成。\nA: T 分数。\nB: T 等于十乘 Z 加五十；平均五十，标准差十，避免负分。\nA: 正态分布下 Z 怎么读？\nB: 约百分之六十八的数据落在正负一个标准差内，百分之九十五落在正负两个内，百分之九十九点七落在正负三个内。\nA: 常用临界值。\nB: 双侧百分之九十五对应一点九六，双侧百分之九十九对应二点五八。\nA: 异常值怎么判断？\nB: 粗略看 Z 的绝对值是否大于三。\nA: 百分等级。\nB: 低于某个分数的人数占总人数的百分比；它只表示位置，不能加减。\nA: 标准分数和百分等级有什么区别？\nB: Z 是等距的，能加减；百分等级是顺序的，只能比高低。\nA: 统计图表也提一句。\nB: 分类数据用条形图，连续数据用直方图，趋势用折线图，相关用散点图，分布用箱线图。\nA: 最后过易错。\nB: 样本方差除以 n 减一；中数要先排序；正偏是平均数大于中数；Z 分数不改变分布形状；百分等级不能平均；平均数对极端值敏感。\nA: 收尾。\nB: 描述统计这一集，记三件事：集中趋势看中心，离散趋势看分散，标准分数看位置。\nA: 就到这。\nB: 下次见。",
+      "link": ""
+    },
+    {
       "id": "self:方差分析",
       "title": "★★★ 14 方差分析：F、η² 与完整算例",
       "album": "心理统计与测量",
@@ -1040,9 +1053,9 @@
       "id": "9276dd55d5f0",
       "title": "★★★ 02 解析马克思剩余价值理论核心",
       "duration": 472,
-      "audio": "https://p3-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/deep_research/5575aecfb960450e80c91c5aa3279041?lk3s=8e244e95&rcl=20261128132334A07622E3392F58E68FD8&rrcfp=bfce7eaa&x-expires=1796448215&x-signature=C7tzOspI2deEtZR06Tw%2BYkltJ54%3D",
-      "cover": "https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/deep_research/27752bedec6f4d6e8494af844bf67aad~tplv-a9rns2rl98-24:1280:720.image?lk3s=8e244e95&rcl=20261128132334A07622E3392F58E68FD8&rrcfp=25d260db&x-expires=1796448215&x-signature=0DRLrS75GVIrgiZqAUQ4jOR3iOg%3D",
-      "expires": 1796448215,
+      "audio": "https://p26-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/deep_research/5575aecfb960450e80c91c5aa3279041?lk3s=8e244e95&rcl=202612050853591F63EB11CBE51511E452&rrcfp=bfce7eaa&x-expires=1797036840&x-signature=zT2nAYyPLmfJZB7zFRX4D3xIX0U%3D",
+      "cover": "https://p26-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/deep_research/27752bedec6f4d6e8494af844bf67aad~tplv-a9rns2rl98-24:1280:720.image?lk3s=8e244e95&rcl=202612050853591F63EB11CBE51511E452&rrcfp=25d260db&x-expires=1797036840&x-signature=4w6yIzR8OdZDVh1qPNiarJcfbO0%3D",
+      "expires": 1797036840,
       "ok": true,
       "album": "政治101",
       "link": "https://www.doubao.com/podcast/9276dd55d5f0"
@@ -1051,9 +1064,9 @@
       "id": "d033450335c6",
       "title": "★★ 03 解析资本主义经济危机与生产价格",
       "duration": 359,
-      "audio": "https://p6-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/deep_research/3348e51a94e74a58adfddb7f86828f76?lk3s=8e244e95&rcl=20261128132335B97F7D02CDB143E4F014&rrcfp=bfce7eaa&x-expires=1796448216&x-signature=N4bH6Uay5ztUlmguTcXJOmQSQuo%3D",
-      "cover": "https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/deep_research/ea3bd51b3f314a328f253755eb7a9a44~tplv-a9rns2rl98-24:1280:720.image?lk3s=8e244e95&rcl=20261128132335B97F7D02CDB143E4F014&rrcfp=25d260db&x-expires=1796448216&x-signature=4yVW5nT2OnHXKnNOWmdZ8KIz6Ps%3D",
-      "expires": 1796448216,
+      "audio": "https://p3-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/deep_research/3348e51a94e74a58adfddb7f86828f76?lk3s=8e244e95&rcl=2026120508540062C54E1CC6CE81CDA984&rrcfp=bfce7eaa&x-expires=1797036841&x-signature=IJ5CbRFmmdf9m16eHv%2FlF1KOBmg%3D",
+      "cover": "https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/deep_research/ea3bd51b3f314a328f253755eb7a9a44~tplv-a9rns2rl98-24:1280:720.image?lk3s=8e244e95&rcl=2026120508540062C54E1CC6CE81CDA984&rrcfp=25d260db&x-expires=1797036841&x-signature=CMBBSkKYxiErQfPUJ2cx4xhOQBw%3D",
+      "expires": 1797036841,
       "ok": true,
       "album": "政治101",
       "link": "https://www.doubao.com/podcast/d033450335c6"
@@ -1062,9 +1075,9 @@
       "id": "136115e98bf2",
       "title": "★★ 04 解析垄断利润的形成",
       "duration": 463,
-      "audio": "https://p26-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/deep_research/4e5a85c2b02b47feb5d7f79950f49559?lk3s=8e244e95&rcl=202611281323366FD5914C647AD9F4B36C&rrcfp=bfce7eaa&x-expires=1796448217&x-signature=7w2JOhRtA9%2BvLBlrV6C%2FIPZFb2k%3D",
-      "cover": "https://p6-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/deep_research/ef205599ba9f43aeb307423020b67747~tplv-a9rns2rl98-24:1280:720.image?lk3s=8e244e95&rcl=202611281323366FD5914C647AD9F4B36C&rrcfp=25d260db&x-expires=1796448217&x-signature=NycaW2YYtObBsaUXYHw219cyxg4%3D",
-      "expires": 1796448217,
+      "audio": "https://p9-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/deep_research/4e5a85c2b02b47feb5d7f79950f49559?lk3s=8e244e95&rcl=2026120508540162C54E1CC6CE81CDAA05&rrcfp=bfce7eaa&x-expires=1797036842&x-signature=mdjk2Dgu2olP36%2Bw28tn9aqnAIg%3D",
+      "cover": "https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/deep_research/ef205599ba9f43aeb307423020b67747~tplv-a9rns2rl98-24:1280:720.image?lk3s=8e244e95&rcl=2026120508540162C54E1CC6CE81CDAA05&rrcfp=25d260db&x-expires=1797036842&x-signature=NFcWEYQ1CNIM1TWxi4WdFTWHLJE%3D",
+      "expires": 1797036842,
       "ok": true,
       "album": "政治101",
       "link": "https://www.doubao.com/podcast/136115e98bf2"
@@ -1073,9 +1086,9 @@
       "id": "64ffe8741917",
       "title": "★★★ 05 《考研政治马原核心概念梳理》",
       "duration": 418,
-      "audio": "https://p9-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/deep_research/80d50379e9524e9db1002e29b5d051d5?lk3s=8e244e95&rcl=20261128132337A015B65BDE9C23DDF093&rrcfp=bfce7eaa&x-expires=1796448219&x-signature=9yY3yXqMJcMAzl60dHNStevj3gQ%3D",
-      "cover": "https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/deep_research/daa5453f28514e8b95c36fc40eadf2f7~tplv-a9rns2rl98-24:1280:720.image?lk3s=8e244e95&rcl=20261128132337A015B65BDE9C23DDF093&rrcfp=25d260db&x-expires=1796448219&x-signature=VcfjqzYcLvGLNkhIgRO%2BSpy5eMc%3D",
-      "expires": 1796448219,
+      "audio": "https://p3-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/deep_research/80d50379e9524e9db1002e29b5d051d5?lk3s=8e244e95&rcl=2026120508540262C54E1CC6CE81CDAA53&rrcfp=bfce7eaa&x-expires=1797036843&x-signature=Hirj3hrY%2Fxh0oXEBQf3XEsu4zII%3D",
+      "cover": "https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/deep_research/daa5453f28514e8b95c36fc40eadf2f7~tplv-a9rns2rl98-24:1280:720.image?lk3s=8e244e95&rcl=2026120508540262C54E1CC6CE81CDAA53&rrcfp=25d260db&x-expires=1797036843&x-signature=iq0aG%2Bus8arwlj1UvKuj3tWXrM8%3D",
+      "expires": 1797036843,
       "ok": true,
       "album": "政治101",
       "link": "https://www.doubao.com/podcast/64ffe8741917"
