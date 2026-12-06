@@ -232,6 +232,45 @@
       "file": "self/教育-知识的表征.mp3",
       "script": "self/教育-知识的表征-文稿.txt",
       "duration": 559
+    },
+    {
+      "slug": "毛中特抽背",
+      "album": "政治101",
+      "title": "★★★ 11 毛中特主观题抽背：五组数字、中国式现代化与三个思想",
+      "file": "self/毛中特-抽背.mp3",
+      "script": "self/毛中特-抽背-文稿.txt",
+      "duration": 603
+    },
+    {
+      "slug": "101翻译题目",
+      "album": "政治101",
+      "title": "★★ 12 101 翻译题目",
+      "file": "self/101翻译题目.mp3",
+      "duration": 530
+    },
+    {
+      "slug": "参数估计",
+      "album": "心理统计",
+      "title": "★★★ 22 参数估计：点估计、区间估计与均值差",
+      "file": "self/统计-参数估计.mp3",
+      "script": "self/统计-参数估计-文稿.txt",
+      "duration": 865
+    },
+    {
+      "slug": "言语理解三级水平",
+      "album": "普通心理学",
+      "title": "★★★ 24 言语理解三级水平：词汇、句子与语篇",
+      "file": "self/普心-言语理解三级水平.mp3",
+      "script": "self/普心-言语理解三级水平-文稿.txt",
+      "duration": 478
+    },
+    {
+      "slug": "儿童脑电与脑机能发展",
+      "album": "发展心理学",
+      "title": "★★★ 10 儿童脑电与脑机能发展：两个加速期、脑重与成熟顺序",
+      "file": "self/发展-儿童脑电与脑机能发展.mp3",
+      "script": "self/发展-儿童脑电与脑机能发展-文稿.txt",
+      "duration": 519
     }
   ],
   "quizzes": [
