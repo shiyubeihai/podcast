@@ -279,6 +279,54 @@
       "file": "self/统计-抽样方法与四原则.mp3",
       "script": "self/统计-抽样方法与四原则-文稿.txt",
       "duration": 517
+    },
+    {
+      "slug": "加工分离说",
+      "album": "实验心理学",
+      "title": "★★★ 30 加工分离说：包含、排除与 R/F 的分离",
+      "file": "self/实验-加工分离说.mp3",
+      "script": "self/实验-加工分离说-文稿.txt",
+      "duration": 533
+    },
+    {
+      "slug": "相关与回归",
+      "album": "心理统计",
+      "title": "★★★ 21 相关与回归：积差相关、特殊相关与回归方程",
+      "file": "self/统计-相关与回归.mp3",
+      "script": "self/统计-相关与回归-文稿.txt",
+      "duration": 420
+    },
+    {
+      "slug": "信度方法补漏",
+      "album": "心理测量",
+      "title": "★★ 08 信度方法补漏：Hoyt、速度测验与方法匹配",
+      "file": "self/测量-信度方法补漏.mp3",
+      "script": "self/测量-信度方法补漏-文稿.txt",
+      "duration": 320
+    },
+    {
+      "slug": "表象",
+      "album": "普通心理学",
+      "title": "★★★ 25 表象：含义、三特征与心理旋转",
+      "file": "self/普心-表象.mp3",
+      "script": "self/普心-表象-文稿.txt",
+      "duration": 491
+    },
+    {
+      "slug": "效度与CTT",
+      "album": "心理统计",
+      "title": "★★★ 23 效度与CTT：方差分解、三种效度与信效度关系",
+      "file": "self/统计-效度与CTT.mp3",
+      "script": "self/统计-效度与CTT-文稿.txt",
+      "duration": 509
+    },
+    {
+      "slug": "想象",
+      "album": "普通心理学",
+      "title": "★★★ 26 想象：功能、种类与综合过程",
+      "file": "self/普心-想象.mp3",
+      "script": "self/普心-想象-文稿.txt",
+      "duration": 449
     }
   ],
   "quizzes": [
