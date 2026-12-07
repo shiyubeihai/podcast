@@ -351,6 +351,22 @@
       "file": "self/教育-自我决定理论与动机内化.mp3",
       "script": "self/教育-自我决定理论与动机内化-文稿.txt",
       "duration": 336
+    },
+    {
+      "slug": "语言发展理论",
+      "album": "发展心理学",
+      "title": "★★★ 11 语言发展理论：强化、先天与相互作用",
+      "file": "self/发展-语言发展理论.mp3",
+      "script": "self/发展-语言发展理论-文稿.txt",
+      "duration": 385
+    },
+    {
+      "slug": "发展心理学史",
+      "album": "发展心理学",
+      "title": "★★ 12 发展心理学史：三个标志点与时间轴",
+      "file": "self/发展-发展心理学史.mp3",
+      "script": "self/发展-发展心理学史-文稿.txt",
+      "duration": 323
     }
   ],
   "quizzes": [
