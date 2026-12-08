@@ -375,6 +375,30 @@
       "file": "self/统计-方差分析设计总表.mp3",
       "script": "self/统计-方差分析设计总表-文稿.txt",
       "duration": 417
+    },
+    {
+      "slug": "心智技能形成理论",
+      "album": "教育心理学",
+      "title": "★★★ 19 心智技能形成理论：加里培林、冯忠良与安德森",
+      "file": "self/教育-心智技能形成理论.mp3",
+      "script": "self/教育-心智技能形成理论-文稿.txt",
+      "duration": 561
+    },
+    {
+      "slug": "情绪与情感",
+      "album": "普通心理学",
+      "title": "★★★ 28 情绪与情感：区别与联系",
+      "file": "self/普心-情绪与情感.mp3",
+      "script": "self/普心-情绪与情感-文稿.txt",
+      "duration": 360
+    },
+    {
+      "slug": "应激与一般适应综合征",
+      "album": "普通心理学",
+      "title": "★★★ 29 应激与一般适应综合征：塞里 GAS 与拉扎鲁斯",
+      "file": "self/普心-应激与一般适应综合征.mp3",
+      "script": "self/普心-应激与一般适应综合征-文稿.txt",
+      "duration": 453
     }
   ],
   "quizzes": [
