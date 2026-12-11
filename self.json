@@ -479,6 +479,14 @@
       "file": "self/政治-法治速记下.mp3",
       "script": "self/政治-法治速记下-文稿.txt",
       "duration": 395
+    },
+    {
+      "slug": "现代测量理论",
+      "album": "心理测量",
+      "title": "★★★ 10 现代测量理论：IRT、Rasch 与概化理论",
+      "file": "self/测量-现代测量理论.mp3",
+      "script": "self/测量-现代测量理论-文稿.txt",
+      "duration": 405
     }
   ],
   "quizzes": [
