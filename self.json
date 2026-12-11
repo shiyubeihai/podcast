@@ -487,6 +487,46 @@
       "file": "self/测量-现代测量理论.mp3",
       "script": "self/测量-现代测量理论-文稿.txt",
       "duration": 405
+    },
+    {
+      "slug": "非参数检验补漏",
+      "album": "心理统计",
+      "title": "★★★ 18 非参数检验补漏：中数检验、Friedman 与肯德尔 W",
+      "file": "self/统计-非参数补漏.mp3",
+      "script": "self/统计-非参数补漏-文稿.txt",
+      "duration": 447
+    },
+    {
+      "slug": "设计题工具选择",
+      "album": "实验心理学",
+      "title": "★★★ 12 设计题工具选择：诱导、测量与构念效度",
+      "file": "self/实验-设计题工具选择.mp3",
+      "script": "self/实验-设计题工具选择-文稿.txt",
+      "duration": 707
+    },
+    {
+      "slug": "内容参照分数",
+      "album": "心理测量",
+      "title": "★★★ 11 内容参照分数：四类分数与常模参照",
+      "file": "self/测量-内容参照分数.mp3",
+      "script": "self/测量-内容参照分数-文稿.txt",
+      "duration": 247
+    },
+    {
+      "slug": "表象补漏",
+      "album": "普通心理学",
+      "title": "★★★ 29 表象补漏：旋转、扫描与模板匹配",
+      "file": "self/普心-表象补漏.mp3",
+      "script": "self/普心-表象补漏-文稿.txt",
+      "duration": 248
+    },
+    {
+      "slug": "反应时补漏",
+      "album": "实验心理学",
+      "title": "★★★ 13 反应时补漏：四阶段、SRT 与 IAT",
+      "file": "self/实验-反应时补漏.mp3",
+      "script": "self/实验-反应时补漏-文稿.txt",
+      "duration": 413
     }
   ],
   "quizzes": [
