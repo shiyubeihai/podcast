@@ -527,6 +527,22 @@
       "file": "self/实验-反应时补漏.mp3",
       "script": "self/实验-反应时补漏-文稿.txt",
       "duration": 413
+    },
+    {
+      "slug": "注意记忆范式补漏",
+      "album": "实验心理学",
+      "title": "★★★ 14 注意与记忆范式补漏：五类总表、Flanker、Simon 与 PRP",
+      "file": "self/实验-注意记忆范式补漏.mp3",
+      "script": "self/实验-注意记忆范式补漏-文稿.txt",
+      "duration": 378
+    },
+    {
+      "slug": "设计类型补漏",
+      "album": "实验心理学",
+      "title": "★★★ 15 实验设计类型补漏：前实验、准实验与所罗门四组",
+      "file": "self/实验-设计类型补漏.mp3",
+      "script": "self/实验-设计类型补漏-文稿.txt",
+      "duration": 569
     }
   ],
   "quizzes": [
