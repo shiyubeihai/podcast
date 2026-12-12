@@ -543,6 +543,22 @@
       "file": "self/实验-设计类型补漏.mp3",
       "script": "self/实验-设计类型补漏-文稿.txt",
       "duration": 569
+    },
+    {
+      "slug": "反应时与信号检测论补漏",
+      "album": "实验心理学",
+      "title": "★★★ 16 反应时与信号检测论补漏：开窗、S-R 相容性与 ROC",
+      "file": "self/实验-反应时与信号检测论补漏.mp3",
+      "script": "self/实验-反应时与信号检测论补漏-文稿.txt",
+      "duration": 611
+    },
+    {
+      "slug": "现象层补漏",
+      "album": "实验心理学",
+      "title": "★★★ 17 现象层补漏：注意、知觉、记忆与行为范式",
+      "file": "self/实验-现象层补漏.mp3",
+      "script": "self/实验-现象层补漏-文稿.txt",
+      "duration": 978
     }
   ],
   "quizzes": [
