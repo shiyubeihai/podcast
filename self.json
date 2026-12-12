@@ -521,6 +521,14 @@
       "duration": 248
     },
     {
+      "slug": "马赫带",
+      "album": "普通心理学",
+      "title": "★★★ 30 马赫带：侧抑制与边缘对比",
+      "file": "self/普心-马赫带.mp3",
+      "script": "self/普心-马赫带-文稿.txt",
+      "duration": 332
+    },
+    {
       "slug": "反应时补漏",
       "album": "实验心理学",
       "title": "★★★ 13 反应时补漏：四阶段、SRT 与 IAT",
@@ -559,6 +567,14 @@
       "file": "self/实验-现象层补漏.mp3",
       "script": "self/实验-现象层补漏-文稿.txt",
       "duration": 978
+    },
+    {
+      "slug": "经典仪器",
+      "album": "实验心理学",
+      "title": "★★★ 18 经典仪器：视觉、听觉、注意、记忆与情绪测量",
+      "file": "self/实验-经典仪器.mp3",
+      "script": "self/实验-经典仪器-文稿.txt",
+      "duration": 638
     }
   ],
   "quizzes": [
