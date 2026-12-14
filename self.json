@@ -671,6 +671,30 @@
       "file": "self/政治-时政05-APEC与主场外交.m4a",
       "script": "self/政治-时政05-APEC与主场外交-文稿.txt",
       "duration": 1026
+    },
+    {
+      "slug": "时政06",
+      "album": "政治101",
+      "title": "★★★ 23 时政（六）：长征精神 90 周年",
+      "file": "self/政治-时政06-长征精神90周年.m4a",
+      "script": "self/政治-时政06-长征精神90周年-文稿.txt",
+      "duration": 928
+    },
+    {
+      "slug": "时政07",
+      "album": "政治101",
+      "title": "★★★ 24 时政（七）：国防和军队建设",
+      "file": "self/政治-时政07-国防和军队建设.m4a",
+      "script": "self/政治-时政07-国防和军队建设-文稿.txt",
+      "duration": 827
+    },
+    {
+      "slug": "时政08",
+      "album": "政治101",
+      "title": "★★★ 25 时政（八）：其他",
+      "file": "self/政治-时政08-其他.m4a",
+      "script": "self/政治-时政08-其他-文稿.txt",
+      "duration": 596
     }
   ],
   "quizzes": [
