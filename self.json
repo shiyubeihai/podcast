@@ -631,6 +631,46 @@
       "file": "self/政治-史纲下.mp3",
       "script": "self/政治-史纲下-文稿.txt",
       "duration": 773
+    },
+    {
+      "slug": "时政01",
+      "album": "政治101",
+      "title": "★★★ 18 时政（一）：四中全会与十五五规划",
+      "file": "self/政治-时政01-四中全会与十五五.m4a",
+      "script": "self/政治-时政01-四中全会与十五五-文稿.txt",
+      "duration": 705
+    },
+    {
+      "slug": "时政02",
+      "album": "政治101",
+      "title": "★★★ 19 时政（二）：五中全会与习近平党建思想",
+      "file": "self/政治-时政02-五中全会与党建思想.m4a",
+      "script": "self/政治-时政02-五中全会与党建思想-文稿.txt",
+      "duration": 741
+    },
+    {
+      "slug": "时政03",
+      "album": "政治101",
+      "title": "★★★ 20 时政（三）：构建人类命运共同体",
+      "file": "self/政治-时政03-人类命运共同体.m4a",
+      "script": "self/政治-时政03-人类命运共同体-文稿.txt",
+      "duration": 767
+    },
+    {
+      "slug": "时政04",
+      "album": "政治101",
+      "title": "★★★ 21 时政（四）：一国两制与祖国统一",
+      "file": "self/政治-时政04-一国两制与祖国统一.m4a",
+      "script": "self/政治-时政04-一国两制与祖国统一-文稿.txt",
+      "duration": 785
+    },
+    {
+      "slug": "时政05",
+      "album": "政治101",
+      "title": "★★★ 22 时政（五）：APEC 与主场外交",
+      "file": "self/政治-时政05-APEC与主场外交.m4a",
+      "script": "self/政治-时政05-APEC与主场外交-文稿.txt",
+      "duration": 1026
     }
   ],
   "quizzes": [
