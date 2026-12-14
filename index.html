@@ -110,6 +110,7 @@ b{font-weight:600}
 .cachebar{display:flex;gap:10px;align-items:center;padding:14px 2px 4px;margin-top:8px;border-top:1px solid var(--line)}
 .cachebar .cacheinfo{flex:1;text-align:center;font-size:12px;color:var(--muted)}
 .cachebar .chip{min-height:30px;padding:5px 12px;font-size:12px}
+.foot{padding:22px 0 10px;text-align:center;font-size:12px;color:var(--muted);letter-spacing:.3px}
 
 /* 空状态 */
 .empty{text-align:center;color:var(--muted);padding:44px 16px;font-size:14px;line-height:1.9}
@@ -272,6 +273,7 @@ b{font-weight:600}
       在仓库的 <code>links.txt</code> 里加一行豆包链接<br>
       保存后等一分钟，点右上角 ↻ 刷新
     </div>
+    <div class="foot" id="foot">始于北海</div>
   </div>
 </section>
 
@@ -381,7 +383,8 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g,
   c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-const APP_VER  = '1.6.54';   // 显示在副标题里，用来分辨手机上是新版还是旧版
+const APP_VER  = '1.6.55';   // 显示在副标题里，用来分辨手机上是新版还是旧版
+$('foot').textContent = '播客台 · v' + APP_VER + ' · 始于北海';
 const LS_PROG = 'podcast.v2.progress';
 const LS_SET  = 'podcast.v2.settings';
 const LS_LAST = 'podcast.v2.last';
