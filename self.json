@@ -695,6 +695,30 @@
       "file": "self/政治-时政08-其他.m4a",
       "script": "self/政治-时政08-其他-文稿.txt",
       "duration": 596
+    },
+    {
+      "slug": "毛中特基础",
+      "album": "政治101",
+      "title": "★★★ 26 毛中特基础理论：毛泽东思想与中特理论体系",
+      "file": "self/政治-毛中特基础.m4a",
+      "script": "self/政治-毛中特基础-文稿.txt",
+      "duration": 992
+    },
+    {
+      "slug": "思修道德观",
+      "album": "政治101",
+      "title": "★★★ 27 思修道德观：四德与个人品德修养",
+      "file": "self/政治-思修道德观.m4a",
+      "script": "self/政治-思修道德观-文稿.txt",
+      "duration": 562
+    },
+    {
+      "slug": "马原收尾",
+      "album": "政治101",
+      "title": "★★★ 28 马原收尾：科学社会主义与政治经济学",
+      "file": "self/政治-马原收尾.m4a",
+      "script": "self/政治-马原收尾-文稿.txt",
+      "duration": 922
     }
   ],
   "quizzes": [
