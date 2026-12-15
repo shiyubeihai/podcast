@@ -3,7 +3,7 @@
  * library.json 和音频始终走网络，避免读到过期的签名地址。
  * 改 index.html 后必须把 VERSION +1，否则手机上还是旧版。
  */
-const VERSION = '2.9.97';
+const VERSION = '2.9.99';
 const CACHE = 'podcast-' + VERSION;
 
 const ASSETS = [
@@ -50,17 +50,25 @@ self.addEventListener('fetch', (e) => {
   // 音频不经过 SW：要不要存到手机由播放器自己决定（IndexedDB）
   if (/\.(mp3|m4a|wav|ogg)$/i.test(url.pathname)) return;
 
-  // 页面导航：先走网络，拿不到再用缓存
+  // 页面导航：网络和缓存赛跑，3 秒没响应就先用缓存，后台继续更新缓存
   if (req.mode === 'navigate') {
-    e.respondWith(
-      fetch(req, { cache: 'no-store' })
-        .then((res) => {
+    const net = fetch(req, { cache: 'no-store' })
+      .then((res) => {
+        if (res && res.status === 200) {
           const copy = res.clone();
           caches.open(CACHE).then((c) => c.put('./index.html', copy)).catch(() => {});
-          return res;
-        })
-        .catch(() => caches.match('./index.html').then((hit) => hit || caches.match('./')))
-    );
+        }
+        return res;
+      });
+    e.waitUntil(net.catch(() => {}));
+    e.respondWith((async () => {
+      const cache = await caches.open(CACHE);
+      const cached = await cache.match('./index.html') || await cache.match('./');
+      if (!cached) return net;
+      const timeout = new Promise((resolve) => setTimeout(() => resolve(null), 3000));
+      const winner = await Promise.race([net.catch(() => null), timeout]);
+      return winner || cached;
+    })());
     return;
   }
 
