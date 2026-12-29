@@ -951,6 +951,30 @@
       "file": "self/社心-自我与人格深化.m4a",
       "script": "self/社心-自我与人格深化-文稿.txt",
       "duration": 773
+    },
+    {
+      "slug": "情绪调节",
+      "album": "普通心理学",
+      "title": "★★★ 37 情绪调节：过程模型、重评与抑制、测量与健康",
+      "file": "self/普心-情绪调节.m4a",
+      "script": "self/普心-情绪调节-文稿.txt",
+      "duration": 1087
+    },
+    {
+      "slug": "网络与社会心理",
+      "album": "社会心理学",
+      "title": "★★★ 17 网络与社会心理：去抑制、算法极化与 AI",
+      "file": "self/社心-网络与社会心理.m4a",
+      "script": "self/社心-网络与社会心理-文稿.txt",
+      "duration": 869
+    },
+    {
+      "slug": "应用社会心理上健康与环境",
+      "album": "社会心理学",
+      "title": "★★★ 18 应用社会心理（上）：健康与环境",
+      "file": "self/社心-应用社会心理上健康与环境.m4a",
+      "script": "self/社心-应用社会心理上健康与环境-文稿.txt",
+      "duration": 893
     }
   ],
   "quizzes": [
