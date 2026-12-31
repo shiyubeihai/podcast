@@ -19,11 +19,11 @@
 普通心理学 | ★★ 13 动机理论的四大关键理论解析 | https://www.doubao.com/podcast/f18395e7272e
 普通心理学 | ★★ 14 动机理论的「新」发展梳理 | https://www.doubao.com/podcast/0d0a61338b9a
 普通心理学 | ★ 15 新兴动机理论与游戏化学习（拓展） | https://www.doubao.com/podcast/e0d8237a0555
-普通心理学 | ★ 16 情绪理论：从生理到认知的演进（一） | https://www.doubao.com/podcast/a569531cb256
-普通心理学 | ★ 17 情绪理论：从生理到认知的演进（二） | https://www.doubao.com/podcast/0602f5c54dbc
-普通心理学 | ★★ 18 智力的主要理论梳理 | https://www.doubao.com/podcast/56809e2647e6
-普通心理学 | ★★ 19 经典条件与操作条件全面对比 | https://www.doubao.com/podcast/ac4376ef7c34
-普通心理学 | ★ 20 社会心理学 8 大块记忆卡 | https://www.doubao.com/podcast/fcfc8ae210b3
+普通心理学 | ★ 16 情绪理论：从生理到认知的演进 | https://www.doubao.com/podcast/0602f5c54dbc
+普通心理学 | ★★ 17 智力的主要理论梳理 | https://www.doubao.com/podcast/56809e2647e6
+普通心理学 | ★★ 18 经典条件与操作条件全面对比 | https://www.doubao.com/podcast/ac4376ef7c34
+# ---------- 社会心理学（青） ----------
+社会心理学 | ★ 02 社会心理学 8 大块记忆卡 | https://www.doubao.com/podcast/fcfc8ae210b3
 
 # ---------- 发展心理学（橙） ----------
 发展心理学 | ★ 01 发展心理学阶段领域纵向总表 | https://www.doubao.com/podcast/169d716df103
@@ -62,9 +62,9 @@
 心理统计 | ★★★ 总结 心理统计与测量重点梳理 | https://www.doubao.com/podcast/745e64aad117
 
 # ---------- 政治101（紫） ----------
-政治101 | ★★★ 01 马克思主义哲学基本内容 | https://www.doubao.com/podcast/0a99b4e192a6
-政治101 | ★★★ 02 解析马克思剩余价值理论核心 | https://www.doubao.com/podcast/9276dd55d5f0
-政治101 | ★★ 03 解析资本主义经济危机与生产价格 | https://www.doubao.com/podcast/d033450335c6
-政治101 | ★★ 04 解析垄断利润的形成 | https://www.doubao.com/podcast/136115e98bf2
-政治101 | ★★★ 05 《考研政治马原核心概念梳理》 | https://www.doubao.com/podcast/64ffe8741917
-政治101 | ★★ 06 思修法基的主要内容 | https://www.doubao.com/podcast/82f37d30f7d3
+考研政治 | ★★★ 01 马克思主义哲学基本内容 | https://www.doubao.com/podcast/0a99b4e192a6
+考研政治 | ★★★ 02 解析马克思剩余价值理论核心 | https://www.doubao.com/podcast/9276dd55d5f0
+考研政治 | ★★ 03 解析资本主义经济危机与生产价格 | https://www.doubao.com/podcast/d033450335c6
+考研政治 | ★★ 04 解析垄断利润的形成 | https://www.doubao.com/podcast/136115e98bf2
+考研政治 | ★★★ 05 《考研政治马原核心概念梳理》 | https://www.doubao.com/podcast/64ffe8741917
+考研政治 | ★★ 06 思修法基的主要内容 | https://www.doubao.com/podcast/82f37d30f7d3
